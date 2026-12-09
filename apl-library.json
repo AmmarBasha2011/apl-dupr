@@ -1,20 +1,20 @@
 {
-  "name": "dupr",
-  "package": "dupr",
-  "version": "1.0.0",
-  "title": "مكتبة dupr — مكتبة dupr للغة APL للغة APL",
-  "description": "مكتبة dupr للغة APL. كلمات عربية للغة APL تلف حزمة dupr.",
-  "entry": "dupr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dupr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dupr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dupr"
+ "name": "dupr",
+ "package": "dupr",
+ "version": "1.0.0",
+ "title": "مكتبة dupr للغة APL",
+ "description": "مكتبة dupr للغة APL. كلمات عربية للغة APL تلف حزمة dupr.",
+ "entry": "dupr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dupr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dupr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dupr"
 }
