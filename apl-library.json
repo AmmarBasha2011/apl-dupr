@@ -3,7 +3,7 @@
  "package": "dupr",
  "version": "1.0.0",
  "title": "مكتبة dupr للغة APL",
- "description": "مكتبة dupr للغة APL. كلمات عربية للغة APL تلف حزمة dupr.",
+ "description": "جلب بيانات لاعبي DUPR بأسماء عربية: ملف اللاعب وأعضاء النادي.",
  "entry": "dupr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
